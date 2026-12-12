@@ -1,12 +1,12 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "description": "Set up CLIProxyAPI, Orca, or Antigravity CLI from a refresh token",
     "homepage": "https://github.com/andreeyka/agygate",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/andreeyka/agygate/releases/download/v0.3.0/agygate-v0.3.0-windows-amd64.zip",
-            "hash": "c00d0128e3446773964f49b248ab618beb47c629a28adbae064aa77224dd02ca"
+            "url": "https://github.com/andreeyka/agygate/releases/download/v0.4.0/agygate-v0.4.0-windows-amd64.zip",
+            "hash": "e37e03ef1a3a78fe31ef534fb3d7b27da12ba4aa9bbe42b1d6f1e2eb311b338d"
         }
     },
     "bin": "agygate.exe",
